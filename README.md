@@ -1,1 +1,1 @@
-Proyecto para clase de Buenas Prácticas de Desarrollo de Software.
+Esta frase se debe quedar en readme
