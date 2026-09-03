@@ -4,8 +4,8 @@
 
 import { useState, useEffect } from "react";
 
-// useState y useEffect son HOOKS de react  useStatemaneja la memoria de 
-// los componentesy useEffect sirve para sincronizar datos en el almacenamiento 
+// useState y useEffect son HOOKS de react  useState maneja la memoria de 
+// los componentes y useEffect sirve para sincronizar datos en el almacenamiento 
 // del navegador//
 
 interface Task {
